@@ -332,7 +332,7 @@
 
 // cars.js
 
-const CARS = [
+export const CARS = [
   {
     id: 1,
     name: "Rolls Royce Phantom",
